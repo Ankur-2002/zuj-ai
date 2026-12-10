@@ -9,7 +9,7 @@ import { mountMcpOAuthAndHttp } from "./mountMcpHttp.js";
 
 export function createHttpApp() {
   const app = express();
-
+  console.log(config)
   app.use(
     cors({
       origin: config.frontendUrl,
