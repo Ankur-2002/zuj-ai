@@ -1,5 +1,5 @@
 const TOKEN_KEY = "auth_token";
-const API_BASE = import.meta.env.VITE_API_URL || "";
+const API_BASE = import.meta.env.VITE_BACKEND_URL || "";
 
 function getHeaders() {
   const headers = { "Content-Type": "application/json" };
@@ -93,7 +93,7 @@ export function clearStoredToken() {
 }
 
 export function googleAuthUrl(returnPath) {
-  const base = import.meta.env.VITE_API_URL || "http://localhost:4000";
+  const base = API_BASE || "http://localhost:4000";
   const url = new URL(`${base}/api/auth/google`);
   if (returnPath && returnPath.startsWith("/")) {
     url.searchParams.set("return_to", returnPath);
