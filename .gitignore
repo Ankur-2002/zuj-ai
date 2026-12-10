@@ -1,0 +1,55 @@
+# --- Dependencies ---
+node_modules/
+
+# --- Environment & secrets ---
+.env
+.env.*
+!.env.example
+
+# --- Build output ---
+dist/
+build/
+frontend/dist/
+
+# --- Vite ---
+*.local
+
+# --- Logs & debug ---
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# --- Test & coverage ---
+coverage/
+.nyc_output/
+
+# --- OS ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Editors (local settings only; rules/docs stay tracked) ---
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Cursor (machine-specific MCP paths) ---
+.cursor/mcp.json
+
+# --- Python (code-review-graph, local tooling) ---
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+
+# --- code-review-graph (local knowledge graph) ---
+.code-review-graph/
